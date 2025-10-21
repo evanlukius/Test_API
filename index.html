@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dota 2 Heroes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Dota 2 Heroes</h1>
+    <div class="controls">
+      <input type="text" id="search" placeholder="Search hero...">
+      <select id="sort">
+        <option value="none">Sort by...</option>
+        <option value="base_health">Base Health</option>
+        <option value="base_attack_min">Base Attack (min)</option>
+        <option value="base_mana">Base Mana</option>
+        <option value="move_speed">Base Speed</option>
+      </select>
+      <button id="reset">Reset</button>
+    </div>
+  </header>
+
+  <section id="filter-roles"></section>
+
+  <main id="hero-list"></main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <span id="close-modal">&times;</span>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Data from <a href="https://api.opendota.com/api/herostats" target="_blank">OpenDota API</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
